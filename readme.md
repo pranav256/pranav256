@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=FE428E&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Pranav+PK+(@pranav256);Systems+%26+Software+Engineer;Autonomous+media+pipelines;Local-first+cryptography;Zero-server+data+engines" alt="Pranav PK (@pranav256) — Systems and Software Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=FE428E&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Pranav+PK+(@pranav256);Software+Developer+%26+Builder;AI+tools+%26+web+apps;Local-first+software;Open-source+builder" alt="Pranav PK (@pranav256) — Software Developer and Builder" />
 
 # Pranav PK (`@pranav256`)
 
@@ -19,7 +19,7 @@
 
 ## About Pranav PK
 
-I'm **Pranav PK** (**`@pranav256`**), an independent systems & software engineer. My work sits at the intersection of **media automation**, **applied cryptography**, **open-source AI tooling**, and **zero-dependency data systems**.
+I'm **Pranav PK** (**`@pranav256`**), an independent software developer and builder creating open-source **AI tools**, **web apps**, and **local-first software**.
 
 - **Autonomous AI pipelines** — turning raw video & podcasts into viral clips with Gemini AI + FFmpeg ([Hooky](https://hoooky.vercel.app))
 - **Local-first security** — Argon2id, AES-256-GCM, Ed25519 · no cloud, no telemetry ([RustyVault](https://github.com/pranav256/RustyVault))
