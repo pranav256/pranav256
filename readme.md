@@ -1,131 +1,178 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=1200&color=FE428E&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Pranav+PK+(@pranav256);Software+Developer+%26+Builder;AI+tools+%26+web+apps;Local-first+software;Open-source+builder" alt="Pranav PK (@pranav256) — Software Developer and Builder" />
-
-# Pranav PK (`@pranav256`)
-
-*Building software that runs lean and doesn't phone home.*
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=pranav256&style=flat-square&color=fe428e&label=Profile+Views)
-[![GitHub followers](https://img.shields.io/github/followers/pranav256?style=flat-square&color=fe428e&label=Followers)](https://github.com/pranav256?tab=followers)
-[![GitHub Stars](https://img.shields.io/github/stars/pranav256?style=flat-square&color=fe428e&label=Stars+Earned)](https://github.com/pranav256)
-[![Portfolio](https://img.shields.io/badge/Portfolio-pranav256.vercel.app-fe428e?style=flat-square&logo=vercel&logoColor=white)](https://pranav256.vercel.app)
+```text
+   .------------------------------------------------------------------------.
+  /   ____________________________________________________________________   \
+ |   |  ____  ____      _    _   _    _ __     __  ____  ____   __        |   |
+ |   | |  _ \|  _ \    / \  | \ | |  / \\ \   / / |___ \| ___| / /_       |   |
+ |   | | |_) | |_) |  / _ \ |  \| | / _ \\ \ / /    __) |___ \| '_ \      |   |
+ |   | |  __/|  _ <  / ___ \| |\  |/ ___ \\ V /    / __/ ___) | (_) |     |   |
+ |   | |_|   |_| \_\/_/   \_\_| \_/_/   \_\\_/    |_____|____/ \___/      |   |
+ |   |____________________________________________________________________|   |
+  \                                                                          /
+   '------------------------------------------------------------------------'
+   [ NODE: PRANAV PK (@pranav256) ]  [ OS: ARTIX LINUX ]  [ REPOS: 64+ ]
+```
 
 </div>
 
+<pre>
+pranav@artix:~$ neofetch --ascii --3d
+
+           /\                 pranav256 @ github
+          /  \                ------------------------------------------
+         / /\ \               Name       Pranav PK (@pranav256)
+        / /  \ \              Focus      AI Tools | Web Apps | Local-First
+       / / /\ \ \             OS         Artix Linux
+      / / /  \ \ \            Web        <a href="https://pranav256.vercel.app">pranav256.vercel.app</a>
+     / /_/____\_\ \           GitHub     <a href="https://github.com/pranav256">github.com/pranav256</a>
+    /______________\
+    \::::::::::::::/          Uptime     Since 2021  (64+ public repos)
+</pre>
+
 ---
 
-## About Pranav PK
+### `$ ls -la /usr/local/stack`
 
-I'm **Pranav PK** (**`@pranav256`**), an independent software developer and builder creating open-source **AI tools**, **web apps**, and **local-first software**.
+```text
++----------------------------------------------------------------------------+
+| LANGUAGES                                                                  |
++------------------------+-------------------------+-------------------------+
+|       .-------.        |        _..---.._        |       +---------+       |
+|      /  o   __|        |      .'  _   _  '.      |       |      _/ |       |
+|      |_____/  |        |     /   | |_| |   \     |       |    _/   |       |
+|      |  /_____|        |    | -- |  _ <  -- |    |       |  _/   _/|       |
+|      |__   o  /        |     \   |_| \_\   /     |       | /___ /  |       |
+|       '-------'        |      '._       _.'      |       +---------+       |
+|         Python         |          Rust           |         Kotlin          |
++------------------------+-------------------------+-------------------------+
+|     +------------+     |     +------------+      |          ( ( (          |
+|     |            |     |     |            |      |           ) ) )         |
+|     |   ___ ___  |     |     |     _ ___  |      |        .--------.       |
+|     |    | (__   |     |     |    | (__   |      |       |   JAVA   |-.    |
+|     |    | ___)  |     |     |  \_| ___)  |      |       |__________|-'    |
+|     +------------+     |     +------------+      |        \________/       |
+|       TypeScript       |       JavaScript        |          Java           |
++------------------------+-------------------------+-------------------------+
 
-- **Autonomous AI pipelines** — turning raw video & podcasts into viral clips with Gemini AI + FFmpeg ([Hooky](https://hoooky.vercel.app))
-- **Local-first security** — Argon2id, AES-256-GCM, Ed25519 · no cloud, no telemetry ([RustyVault](https://github.com/pranav256/RustyVault))
-- **AI design tooling** — open-source MCP server, 62 curated themes & React component registry ([Eidova](https://eidova.vercel.app))
-- **Serverless data delivery** — Rust collector + GitHub Actions as a backend, open CORS, zero infrastructure cost ([news-api](https://news-api-live.vercel.app))
-- **Open source contributor** — NASA OpenMCT, Avdan OS, Better Auth
-- **Portfolio & Engineering Notes** — [pranav256.vercel.app](https://pranav256.vercel.app) · [All Projects](https://pranav256.vercel.app/projects)
-
-```sh
-$ uname -a
-Void Linux · runit init · Neovim (Lua) · Fish shell · Alacritty · Tmux
++----------------------------------------------------------------------------+
+| AI, MEDIA & SYSTEMS                                                        |
++------------------------+-------------------------+-------------------------+
+|           /\           |       /|  /|  /|        |        |   |   |        |
+|          /  \          |      / | / | / |        |       ||| ||| |||       |
+|      .--'    '--.      |     |  |/  |/  |        |      |||||||||||||      |
+|      '--.    .--'      |     | /|  /|  /|        |       ||| ||| |||       |
+|          \  /          |     |/ | / | / |        |        |   |   |        |
+|           \/           |                         |                         |
+|       Gemini API       |         FFmpeg          |     Faster Whisper      |
++------------------------+-------------------------+-------------------------+
+|          .--.          |        [AGENT]          |          .---.          |
+|         (    )         |           |             |        .'\   /'.        |
+|      .--.'--'.--.      |        ===+===          |       /   \ /   \       |
+|     (    )  (    )     |        |     |          |      |--- (o) ---|      |
+|      '--'    '--'      |       [UI] [API]        |       \   / \   /       |
+|                        |                         |        './___\.'        |
+|         OpenCV         |           MCP           |          React          |
++------------------------+-------------------------+-------------------------+
+|        .-----.         |      .--.   .--.        |       \`.     .'/       |
+|      .' |\  | '.       |     (    '-'    )       |        \ `. .' /        |
+|     /   | \ |   \      |       .--.   .--.       |         \  /  /         |
+|     |   |  \|   |      |      (    '-'    )      |          \/  /          |
+|      \  |   \  /       |                         |           / /           |
+|       '-------'        |                         |          /_/            |
+|        Next.js         |      Tailwind CSS       |          Vite           |
++------------------------+-------------------------+-------------------------+
+|          .--.          |        [ ][ ][ ]        |           (o)           |
+|         |o_o |         |     [ ][ ][ ][ ]        |            |\           |
+|         |:_/ |         |    .----------------.   |            | (o)        |
+|        //   \ \        |   /   o        ____/    |            | /          |
+|       (|     | )       |   \___________/         |           (o)           |
+|      /'\_   _/`\       |                         |                         |
+|         Linux          |         Docker          |           Git           |
++------------------------+-------------------------+-------------------------+
 ```
 
 ---
 
-## Tech Stack
+### `$ cat ~/projects.list`
 
-<div align="center">
-
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=python,rust,ts,js,go,java,bash&theme=dark" alt="Python, Rust, TypeScript, JavaScript, Go, Java, Bash" />
-
-**AI & Media**
-
-<img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV" />
-&nbsp;
-<img src="https://img.shields.io/badge/Gemini_API-4285F4?style=flat-square&logo=google&logoColor=white" alt="Gemini API" />
-<img src="https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white" alt="FFmpeg" />
-<img src="https://img.shields.io/badge/Faster_Whisper-412991?style=flat-square&logo=openai&logoColor=white" alt="Faster Whisper" />
-<img src="https://img.shields.io/badge/yt--dlp-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="yt-dlp" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,html,css&theme=dark" alt="React, Next.js, Tailwind CSS, Vite, HTML, CSS" />
-
-**Tools & Infra**
-
-<img src="https://skillicons.dev/icons?i=linux,neovim,docker,git,github,githubactions&theme=dark" alt="Linux, Neovim, Docker, Git, GitHub, GitHub Actions" />
-
-</div>
-
----
-
-## Selected Projects
-
-| Project | Description | Live / Links | Stack |
-|---|---|---|---|
-| [**Hooky-engine**](https://github.com/pranav256/Hooky-engine) | Autonomous AI video clipper & open-source Opus Clip alternative. Turns long YouTube videos into captioned 9:16 Shorts, Reels & TikToks. | [hoooky.vercel.app](https://hoooky.vercel.app) · [Site repo](https://github.com/pranav256/hooky-website) | Python · Gemini · FFmpeg |
-| [**RustyVault**](https://github.com/pranav256/RustyVault) | Local-first encrypted desktop password manager with Argon2id key derivation and AES-256-GCM authenticated encryption. Zero telemetry. | [Project page](https://pranav256.vercel.app/projects/rustyvault) · [Blog](https://pranav256.vercel.app/blog/local-first-by-design) | Rust · egui |
-| [**Eidova (`eidova-mcp`)**](https://github.com/pranav256/eidova-mcp) | Open-source MCP design tools, 62 approved themes, UI review engine, and local React component registry for coding agents. | [eidova.vercel.app](https://eidova.vercel.app) · [MCP endpoint](https://eidova-mcp.vercel.app) | TypeScript · MCP · React |
-| [**Anor**](https://github.com/pranav256/Anor) | Evidence-first public-surface intelligence workstation for OSINT discovery, entity correlation, and structured dossiers. | [anor-bay.vercel.app](https://anor-bay.vercel.app) | TypeScript · React · Node.js |
-| [**news-api**](https://github.com/pranav256/news-api) & [**news-api-web**](https://github.com/pranav256/news-api-web) | Free, no-key global news JSON collected by Rust via GitHub Actions, paired with an editorial broadsheet reader and API portal. | [news-api-live.vercel.app](https://news-api-live.vercel.app) | Rust · Next.js · GH Actions |
-| [**24x7**](https://github.com/pranav256/24x7) | Live multi-country React news reader powered by `news-api`. | [24x7.vercel.app](https://24x7.vercel.app) | React · TypeScript · Tailwind |
-| [**NoSlop (`block-ai-slop`)**](https://github.com/pranav256/block-ai-slop) | Local-first YouTube AI slop blocker using metadata heuristics and statistical scoring. | [Blog](https://pranav256.vercel.app/blog/filtering-the-feed) | JavaScript · Manifest V3 |
-| [**Council Eight**](https://github.com/pranav256/council-eight) | Browser extension that runs multi-model AI debates across signed-in web sessions and synthesizes a chair report. | [Project page](https://pranav256.vercel.app/projects/council-eight) | JavaScript · Browser Ext |
-| [**sysmon-cli**](https://github.com/pranav256/sysmon-cli) | Lightweight Python 3 CLI for system resource inspection, network latency benchmarking, and diagnostics. | [Project page](https://pranav256.vercel.app/projects/sysmon-cli) | Python · psutil |
-| [**CelestAI**](https://github.com/pranav256/celestAI) | Multi-modal AI creative workspace for writing, coding, images, narration, and video. | [celest.vercel.app](https://celest.vercel.app) | Next.js · TypeScript |
-| [**Vercel Analytics Admin**](https://github.com/pranav256/vercel-analytics-admin) | Multi-project Vercel Web Analytics telemetry and fleet administration console. | [Live console](https://vercel-analytics-dashboard-gamma.vercel.app) | Next.js · TypeScript |
-| [**config**](https://github.com/pranav256/config) | Dotfiles for Void Linux (`runit`), Neovim (Lua), Fish shell, Alacritty, and Tmux. | [Repository](https://github.com/pranav256/config) | Shell · Lua |
-
-Browse the complete catalog at **[pranav256.vercel.app/projects](https://pranav256.vercel.app/projects)**.
-
----
-
-## Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=pranav256&show_icons=true&theme=radical&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github" height="165" alt="Pranav PK GitHub Stats" />
-&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pranav256&layout=compact&theme=radical&hide_border=true&langs_count=8" height="165" alt="Pranav PK Top Languages" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=pranav256&theme=radical&hide_border=true&date_format=j%20M%5B%20Y%5D" alt="Pranav PK GitHub Streak Stats" />
-
-</div>
+<pre>
++----------------------------------------------------------------------------+
+| SELECTED PROJECTS                                  [ <a href="https://pranav256.vercel.app/projects">ALL PROJECTS &gt;&gt;</a> ]     |
++----------------------------------------------------------------------------+
+|                                                                            |
+|  &gt; <a href="https://github.com/pranav256/Hooky">Hooky</a>  (<a href="https://hoooky.vercel.app">live</a> | <a href="https://github.com/pranav256/hooky-android">android</a> | <a href="https://github.com/pranav256/hooky-website">web</a>)                                           |
+|    Autonomous AI video clipper. Turns long YouTube videos into captioned   |
+|    9:16 Shorts, Reels &amp; TikToks.                                           |
+|    [Python] [Gemini AI] [Faster Whisper] [FFmpeg] [Kotlin]                 |
+|                                                                            |
+|  &gt; <a href="https://github.com/pranav256/RustyVault">RustyVault</a>  (<a href="https://pranav256.vercel.app/projects/rustyvault">page</a>)                                                      |
+|    Local-first encrypted desktop password manager with Argon2id key        |
+|    derivation and AES-256-GCM authenticated encryption. Zero telemetry.    |
+|    [Rust] [egui] [Argon2id] [AES-256-GCM]                                  |
+|                                                                            |
+|  &gt; <a href="https://github.com/pranav256/eidova-mcp">Eidova</a>  (<a href="https://eidova.vercel.app">live</a> | <a href="https://eidova-mcp.vercel.app">mcp</a>)                                                    |
+|    Open-source MCP design tools, 400+ curated themes, UI review engine,    |
+|    and local React component registry for coding agents.                   |
+|    [Python] [TypeScript] [MCP] [React]                                     |
+|                                                                            |
+|  &gt; <a href="https://github.com/pranav256/Anor">Anor</a>  (<a href="https://anor-bay.vercel.app">live</a>)                                                            |
+|    Evidence-first public-surface intelligence workstation for OSINT        |
+|    discovery, entity correlation, and structured dossiers.                 |
+|    [TypeScript] [React] [Node.js]                                          |
+|                                                                            |
+|  &gt; <a href="https://github.com/pranav256/news-api">news-api</a> + <a href="https://github.com/pranav256/news-api-web">news-api-web</a> + <a href="https://github.com/pranav256/24x7">24x7</a>  (<a href="https://news-api-live.vercel.app">news-api</a> | <a href="https://24x7.vercel.app">24x7</a>)                       |
+|    Free, no-key global news JSON collected by Rust via GitHub Actions,     |
+|    paired with an editorial broadsheet reader and multi-country UI.        |
+|    [Rust] [Next.js] [TypeScript] [GitHub Actions]                          |
+|                                                                            |
+|  &gt; <a href="https://github.com/pranav256/opencode-provider-recovery">opencode-provider-recovery</a>                                              |
+|    OpenCode plugin for turn-99 auto-compaction, per-provider concurrency   |
+|    limiting, and encrypted-history recovery.                               |
+|    [JavaScript] [OpenCode]                                                 |
+|                                                                            |
+|  &gt; <a href="https://github.com/pranav256/Slow-Mo">Slow-Mo</a>  |  <a href="https://github.com/pranav256/git-story-atlas">git-story-atlas</a>  |  <a href="https://github.com/pranav256/oci-vm-retry">oci-vm-retry</a>                            |
+|    OpenCV frame interpolation, commit-history field guide, &amp; OCI VM retry. |
+|    [Python] [OpenCV] [JavaScript] [SSH]                                    |
+|                                                                            |
+|  &gt; <a href="https://github.com/pranav256/block-ai-slop">NoSlop</a>  |  <a href="https://github.com/pranav256/council-eight">Council Eight</a>  (<a href="https://pranav256.vercel.app/projects/council-eight">page</a>)                                        |
+|    YouTube AI slop blocker (heuristics) &amp; multi-model AI debate extension. |
+|    [JavaScript] [Manifest V3] [Browser Extension]                          |
+|                                                                            |
++----------------------------------------------------------------------------+
+</pre>
 
 ---
 
-## Contribution Snake
+### `$ gh stats --user pranav256`
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pranav256/pranav256/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pranav256/pranav256/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/pranav256/pranav256/output/github-contribution-grid-snake.svg" />
-  </picture>
-</div>
-
----
-
-## Contact
-
-| | |
-|---|---|
-| **Name / Handle** | **Pranav PK** (`@pranav256`) |
-| **Portfolio** | [pranav256.vercel.app](https://pranav256.vercel.app) |
-| **Projects** | [pranav256.vercel.app/projects](https://pranav256.vercel.app/projects) |
-| **Email** | [pranav628@proton.me](mailto:pranav628@proton.me) |
-| **PGP** | [`42F6 FCD9 470F 9BED`](https://github.com/pranav256.gpg) · Ed25519 · verified |
-| **GitHub** | [@pranav256](https://github.com/pranav256) |
+```text
++-------------------------------------+--------------------------------------+
+| GITHUB OVERVIEW (12M)               | PRIMARY LANGUAGES                    |
++-------------------------------------+--------------------------------------+
+|  Public Repos   : 64+               |  Python     [###########.......] 32% |
+|  Stars Earned   : 61                |  TypeScript [#########.........] 26% |
+|  Commits (12m)  : 685               |  JavaScript [######............] 18% |
+|  Open Source    : Active            |  Rust       [#####.............] 14% |
++-------------------------------------+--------------------------------------+
+```
 
 ---
 
-<div align="center">
-<sub>Pranav PK (@pranav256) · Writing lean software since 2021 · 55+ public repos</sub>
-</div>
+### `$ finger pranav256`
+
+<pre>
++----------------------------------------------------------------------------+
+| CONTACT                                                                    |
++----------------------------------------------------------------------------+
+|  Handle     @pranav256 (Pranav PK)                                         |
+|  Portfolio  <a href="https://pranav256.vercel.app">https://pranav256.vercel.app</a>                                   |
+|  Email      <a href="mailto:pranav628@proton.me">pranav628@proton.me</a>                                            |
+|  GitHub     <a href="https://github.com/pranav256">https://github.com/pranav256</a>                                   |
++----------------------------------------------------------------------------+
+         \      \       \       |       /       /      /
+          \______\_______\______|______/_______/______/
+         /        /       /     |     \       \        \
+        /________/_______/______|______\_______\________\
+                  PRANAV PK (@pranav256) // EOF
+</pre>
