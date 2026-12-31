@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="88" viewBox="0 0 216 88" role="img" aria-labelledby="title-volteia">
+  <title id="title-volteia">Volteia · experimental Servo browser</title>
+  <style>text{font-family:Verdana,Arial,sans-serif;fill:#292238}.caption{font:9px Consolas,monospace;letter-spacing:.8px;fill:#655873}.mark{color:#2465a5}@media(prefers-color-scheme:dark){text{fill:#f4efff}.caption{fill:#bdb0ce}.mark{color:#81c6ff}}</style>
+  <g class="mark" transform="translate(6 18) scale(.54)"><g fill="currentColor"><path d="M33 12A39 39 0 0 0 9 48A39 39 0 0 0 87 48A39 39 0 0 0 63 12L48 54ZM24 37H34L48 70L62 37H72L48 86Z" fill-rule="evenodd"/></g></g>
+  <text x="70" y="42" font-size="20" font-weight="700" letter-spacing="-.65">Volteia</text>
+  <text x="70" y="61" class="caption">SERVO BROWSER</text>
+</svg>

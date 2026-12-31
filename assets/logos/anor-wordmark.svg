@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="88" viewBox="0 0 216 88" role="img" aria-labelledby="title-anor">
+  <title id="title-anor">Anor · investigation</title>
+  <style>text{font-family:Verdana,Arial,sans-serif;fill:#292238}.caption{font:9px Consolas,monospace;letter-spacing:.8px;fill:#655873}.mark{color:#946319}@media(prefers-color-scheme:dark){text{fill:#f4efff}.caption{fill:#bdb0ce}.mark{color:#ffcf6c}}</style>
+  <g class="mark" transform="translate(6 18) scale(.54)"><g fill="currentColor"><defs><mask id="cut-anor-initial-02-7" maskUnits="userSpaceOnUse" x="0" y="0" width="96" height="96"><rect width="96" height="96" fill="white"/><g fill="black" stroke="black"><path d="M26 49Q48 28 70 49Q48 70 26 49Z"/><path d="M42 73H54L60 85H36Z"/></g></mask></defs><g mask="url(#cut-anor-initial-02-7)"><path d="M48 10L86 83H66L58 67H38L30 83H10Z"/></g><circle cx="48" cy="49" r="7"/></g></g>
+  <text x="70" y="42" font-size="20" font-weight="700" letter-spacing="-.65">Anor</text>
+  <text x="70" y="61" class="caption">INVESTIGATION</text>
+</svg>

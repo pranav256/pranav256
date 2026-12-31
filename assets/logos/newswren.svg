@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="216" height="88" viewBox="0 0 216 88" role="img" aria-labelledby="title-newswren">
+  <title id="title-newswren">NewsWren · news API</title>
+  <style>text{font-family:Verdana,Arial,sans-serif;fill:#292238}.caption{font:9px Consolas,monospace;letter-spacing:.8px;fill:#655873}.mark{color:#94521f}@media(prefers-color-scheme:dark){text{fill:#f4efff}.caption{fill:#bdb0ce}.mark{color:#edbd88}}</style>
+  <g class="mark" transform="translate(6 18) scale(.54)"><g fill="currentColor"><path fill-rule="evenodd" d="M17 13H60L81 34V61L67 83L49 69L32 83L17 61ZM63 20V31H74ZM28 59V28H36L53 50V28H61V63H53L36 42V59Z"/></g></g>
+  <text x="70" y="42" font-size="20" font-weight="700" letter-spacing="-.65">NewsWren</text>
+  <text x="70" y="61" class="caption">NEWS API</text>
+</svg>

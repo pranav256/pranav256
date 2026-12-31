@@ -1,0 +1,28 @@
+Technology icons from Simple Icons 16.0.0
+https://github.com/simple-icons/simple-icons/tree/16.0.0
+The enclosing tile styling is local. Original icon paths are unchanged.
+Simple Icons is distributed under CC0-1.0. Brand-specific licenses and trademark guidance also apply.
+https://github.com/simple-icons/simple-icons/blob/16.0.0/DISCLAIMER.md
+
+{"slug":"python","title":"Python","source":"https://www.python.org/community/logos/","guidelines":"https://www.python.org/community/logos/"}
+{"slug":"rust","title":"Rust","source":"https://www.rust-lang.org","license":{"type":"CC-BY-SA-4.0"},"guidelines":"https://www.rust-lang.org/policies/media-guide"}
+{"slug":"kotlin","title":"Kotlin","source":"https://www.jetbrains.com/company/brand/logos/","guidelines":"https://www.jetbrains.com/company/brand/"}
+{"slug":"typescript","title":"TypeScript","source":"https://www.typescriptlang.org/branding","guidelines":"https://www.typescriptlang.org/branding"}
+{"slug":"javascript","title":"JavaScript","source":"https://github.com/voodootikigod/logo.js/blob/1544bdeed6d618a6cfe4f0650d04ab8d9cfa76d9/js.svg","license":{"type":"MIT"}}
+{"slug":"openjdk","title":"OpenJDK","source":"https://hg.openjdk.java.net/duke/duke/file/ca00f100dafc/vector/Agent.svg","license":{"type":"BSD-3-Clause"}}
+{"slug":"react","title":"React","source":"https://github.com/facebook/create-react-app/blob/282c03f9525fdf8061ffa1ec50dce89296d916bd/test/fixtures/relative-paths/src/logo.svg"}
+{"slug":"nextdotjs","title":"Next.js","source":"https://vercel.com/design/brands#next-js","guidelines":"https://vercel.com/design/brands#next-js"}
+{"slug":"nodedotjs","title":"Node.js","source":"https://nodejs.org/en/about/branding","guidelines":"https://nodejs.org/en/about/branding"}
+{"slug":"tailwindcss","title":"Tailwind CSS","source":"https://tailwindcss.com/brand","guidelines":"https://tailwindcss.com/brand"}
+{"slug":"sqlite","title":"SQLite","source":"https://github.com/sqlite/sqlite/blob/43e862723ec680542ca6f608f9963c0993dd7324/art/sqlite370.eps"}
+{"slug":"android","title":"Android","source":"https://partnermarketinghub.withgoogle.com/brands/android/visual-identity/visual-identity/logo-lock-ups","license":{"type":"CC-BY-3.0"},"guidelines":"https://developer.android.com/distribute/marketing-tools/brand-guidelines#brand-android"}
+{"slug":"linux","title":"Linux","source":"https://www.linuxfoundation.org/the-linux-mark/"}
+{"slug":"docker","title":"Docker","source":"https://www.docker.com/company/newsroom/media-resources"}
+{"slug":"git","title":"Git","source":"https://git-scm.com/downloads/logos","license":{"type":"CC-BY-3.0"}}
+{"slug":"githubactions","title":"GitHub Actions","source":"https://github.com/features/actions"}
+{"slug":"vercel","title":"Vercel","source":"https://vercel.com/geist/brands","guidelines":"https://vercel.com/geist/brands"}
+{"slug":"googlecolab","title":"Google Colab","source":"https://colab.research.google.com"}
+{"slug":"ollama","title":"Ollama","source":"https://github.com/ollama/ollama/issues/2152#issuecomment-1905286922"}
+{"slug":"huggingface","title":"Hugging Face","source":"https://huggingface.co/brand","guidelines":"https://huggingface.co/brand"}
+{"slug":"pytorch","title":"PyTorch","source":"https://github.com/pytorch/pytorch.github.io/blob/8f083bd12192ca12d5e1c1f3d236f4831d823d8f/assets/images/logo.svg","guidelines":"https://github.com/pytorch/pytorch.github.io/blob/381117ec296f002b2de475402ef29cca6c55e209/assets/brand-guidelines/PyTorch-Brand-Guidelines.pdf"}
+{"slug":"opencv","title":"OpenCV","source":"https://opencv.org/resources/media-kit/","guidelines":"https://opencv.org/resources/media-kit/"}

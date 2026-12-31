@@ -1,14 +1,14 @@
-# Automatically redraws your activity koi every night
-name: Koi
+name: Activity pond
 
 on:
   schedule:
-    # Just after midnight UTC, so the koi shows the day that just ended.
     - cron: "20 0 * * *"
   workflow_dispatch:
   push:
     paths:
       - .github/workflows/koi.yml
+      - .github/scripts/activity-pond.mjs
+      - .github/scripts/activity-pond.test.mjs
 
 permissions:
   contents: write
@@ -20,19 +20,21 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: yalongwastaken/git-koi@v1
-        with:
-          body: white
-          output-dir: koi
-      - name: Commit the koi if it changed
+      - name: Check the activity renderer
+        run: node --test .github/scripts/activity-pond.test.mjs
+      - name: Draw the public activity pond
+        env:
+          PROFILE_OWNER: ${{ github.repository_owner }}
+        run: node .github/scripts/activity-pond.mjs "$PROFILE_OWNER"
+      - name: Commit the pond if it changed
         shell: bash
         run: |
-          git add koi/koi.gif koi/koi.png
+          git add koi/activity.svg koi/activity-compact.svg
           if git diff --cached --quiet; then
-            echo "The koi is unchanged; nothing to commit."
+            echo "The activity pond is unchanged; nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --quiet --message "koi: redraw activity koi"
+          git commit --quiet --message "chore(profile): redraw activity pond"
           git push --quiet

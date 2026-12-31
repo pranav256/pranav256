@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 36" width="1200" height="108" shape-rendering="crispEdges">
+  <title>Quest log. The fishing cat chases a gold coin across the rooftops.</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      #runner { animation: run 6s steps(75) infinite }
+      #coin { animation: bounce 6s steps(15) infinite }
+      #paws { animation: stride .36s steps(2) infinite alternate }
+      @keyframes run {
+        0%,12% { transform:translateX(-46px) }
+        54% { transform:translateX(54px) }
+        61% { transform:translate(69px,-9px); animation-timing-function:steps(8) }
+        68% { transform:translateX(86px) }
+        100% { transform:translateX(168px) }
+      }
+      @keyframes bounce {
+        0%,58% { opacity:1;transform:translateY(0) }
+        62% { opacity:1;transform:translateY(-4px) }
+        66%,100% { opacity:0;transform:translateY(-8px) }
+      }
+      @keyframes stride { to { transform:translateX(2px) } }
+    }
+  </style>
+  <path fill="#201a45" d="M0 0h400v36H0z"/>
+  <path fill="#483572" d="M154 36V24h9v-8h10v7h9V11h10v10h12v-6h8V9h5v6h6v9h11v-6h8v-7h11v9h10v7h14v-9h9v-4h8v9h14v-4h8v5h6v-8h11v7h7V12h4V9h6v3h4v8h8V9h6v4h7v9h9v-6h4v-6h6v6h6v20Z"/>
+  <path fill="#ffb483" d="M166 19h2v2h-2zM185 14h2v2h-2zM188 18h2v2h-2zM211 18h2v2h-2zM215 21h2v2h-2zM247 15h2v2h-2zM281 22h2v2h-2zM345 14h2v2h-2zM349 17h2v2h-2zM369 16h2v2h-2zM390 21h2v2h-2z"/>
+  <path fill="#110f28" d="M148 29h252v7H148zM145 25h14v11h-14zM185 26h36v8h-36zM359 24h41v12h-41z"/>
+  <path fill="#9573da" d="M148 28h252v1H148zM185 26h36v1h-36zM359 24h41v1h-41z"/>
+  <path fill="#fff6cd" d="M175 6h1v1h-1zM225 8h1v1h-1zM278 10h1v1h-1zM327 6h1v1h-1zM381 6h1v1h-1zM255 4h1v2h2v1h-2v2h-1V7h-2V6h2z"/>
+  <g id="coin">
+    <path fill="#ffac42" d="M310 8h6v2h2v7h-2v2h-6v-2h-2v-7h2Z"/>
+    <path fill="#fff7b6" d="M310 9h5v1h-4v5h-2v-4h1zM313 11h2v5h-2zM304 7h1v2h2v1h-2v2h-1v-2h-2V9h2z"/>
+  </g>
+  <g id="runner">
+    <path fill="#120f26" d="M213 19h6v2h3v-4h7v-5h4v2h4v-2h4v11h-2v4h-17v-3h-7v-2h-2Z"/>
+    <path fill="#ff9946" d="M215 20h3v2h5v-4h7v-4h2v2h6v-2h2v8h-4v3h-13v-2h-8Z"/>
+    <path fill="#fff1c1" d="M214 19h3v3h-3zM230 23h5v2h-5zM234 20h6v2h-6z"/>
+    <path fill="#241338" d="M233 17h1v2h-1zM238 17h1v2h-1z"/>
+    <path fill="#38e2ce" d="M229 21h5v2h-5v-2h-3v-2h-5v-2h-3v-2h5v2h4v2h2z"/>
+    <path id="paws" fill="#ffcf82" d="M222 25h3v2h-3zM234 25h3v2h-3z"/>
+  </g>
+  <path fill="#ffb052" d="M10 13h4v-3h12v3h4v14H10Z"/>
+  <path fill="#b54d4f" d="M12 14h16v11H12Z"/>
+  <path fill="#ffdd77" d="M10 18h20v2H10zM18 17h4v6h-4z"/>
+  <text fill="#fff0c9" x="39" y="24" font-size="16" font-weight="bold" font-family="monospace" letter-spacing="1.5">QUEST LOG</text>
+</svg>
